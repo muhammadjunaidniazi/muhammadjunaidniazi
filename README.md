@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2F8D46&height=180&section=header&text=Muhammad%20Junaid%20Niazi&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Muhammad Junaid Niazi animated banner" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=2F8D46&center=true&vCenter=true&width=700&lines=Muhammad+Junaid+Niazi;Python+%E2%80%A2+Web+%E2%80%A2+AI+Agents;GSoC+2027+Aspirant" alt="Typing animation" />
+</p>
+
 <h1 align="center">👋 Muhammad Junaid Niazi</h1>
 
 <h3 align="center">BSCS Student • Python & Web Developer • AI Agents Learner</h3>
